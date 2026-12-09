@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# DVC (keep *.dvc pointer files and .dvc/config tracked)
+.dvc/cache/
+.dvc/tmp/
+.dvc/plots/
+.dvc/config.local
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Large Model Weights & Raw Data Archives (track via DVC or manifest checksums)
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.bin
+*.h5
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Signing Private Keys & Environment Secrets (never commit private keys)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.priv
+secrets/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+#Ai skill
+.agents/
+.github/
+.specify/
+README.md
